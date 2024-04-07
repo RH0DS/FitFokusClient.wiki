@@ -3,7 +3,7 @@ Skapades den här nu?
 Edit: jag det gjorde den  =)
 
 
-Login Screen
+Pages
 ---
 - Dashboard screen: This si sthe home page where the competitives will see their standings compared to eachothers
 ---
