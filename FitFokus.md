@@ -1,4 +1,5 @@
 Welcome to the FitFokusClient wiki!
+This is the documentation for the FitFokus UI.
 
 # Pages
 ### **Dashboard screen**:<br/> 
