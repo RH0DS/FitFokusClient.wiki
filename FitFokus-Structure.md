@@ -7,5 +7,5 @@
 ---
 -###  Profile screen: This is the page you'll see what user details has been stored
 ---
-- ### History screen: this screen shows all **your** results
+-### History screen: this screen shows all **your** results
 ---
