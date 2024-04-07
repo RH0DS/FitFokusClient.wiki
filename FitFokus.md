@@ -3,7 +3,7 @@ Welcome to the FitFokusClient wiki!
 
 # Pages
 ---
-### Dashboard screen:<br/> 
+Dashboard screen:<br/> 
 This is sthe home page where the competitives will see their standings compared to eachothers
 ---
 ### RegisterResult screen:<br/> 
