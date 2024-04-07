@@ -1,6 +1,7 @@
 Welcome to the FitFokusClient wiki!
 
 hej
+This is sthe home page where the competitives will see their standings compared to eachothers
 # Pages
 ---
 # Dashboard screen:<br/> 
